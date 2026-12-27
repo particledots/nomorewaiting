@@ -1,0 +1,49 @@
+0 s1Linked v1 | Stage 1 Linked | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+1 s1In v1 | Stage 1 In | range 0.0000..1.0000 step 0.0000 | default 1.0000
+2 s1Link v1 | Stage 1 Link | range 0.0000..1.2000 step 0.0000 | default 0.3000
+3 s1Delay v1 | Stage 1 Delay | range 0.0000..1.0000 step 0.0000 | default 0.3929
+4 s1Source v1 | Stage 1 Move source | range 0.0000..4.0000 step 1.0000 | default 0.0000 | choices Off;LFO 1;LFO 2;Follower;Stage before
+5 s1Move v1 | Stage 1 Move | range -1.0000..1.0000 step 0.0000 | default 0.0000
+6 s1Sync v1 | Stage 1 Sync | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+7 s1Feedback v1 | Stage 1 Feedback | range 0.0000..1.2000 step 0.0000 | default 0.2500
+8 s1Back v1 | Stage 1 Back | range 0.0000..1.2000 step 0.0000 | default 0.0000
+9 s1Level v1 | Stage 1 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+10 s1Pan v1 | Stage 1 Pan | range -1.0000..1.0000 step 0.0000 | default -0.5000
+11 s2Linked v1 | Stage 2 Linked | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+12 s2In v1 | Stage 2 In | range 0.0000..1.0000 step 0.0000 | default 0.0000
+13 s2Link v1 | Stage 2 Link | range 0.0000..1.2000 step 0.0000 | default 0.6200
+14 s2Delay v1 | Stage 2 Delay | range 0.0000..1.0000 step 0.0000 | default 0.5357
+15 s2Source v1 | Stage 2 Move source | range 0.0000..4.0000 step 1.0000 | default 1.0000 | choices Off;LFO 1;LFO 2;Follower;Stage before
+16 s2Move v1 | Stage 2 Move | range -1.0000..1.0000 step 0.0000 | default 0.1200
+17 s2Sync v1 | Stage 2 Sync | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+18 s2Feedback v1 | Stage 2 Feedback | range 0.0000..1.2000 step 0.0000 | default 0.2000
+19 s2Back v1 | Stage 2 Back | range 0.0000..1.2000 step 0.0000 | default 0.1500
+20 s2Level v1 | Stage 2 Level | range 0.0000..1.0000 step 0.0000 | default 0.7200
+21 s2Pan v1 | Stage 2 Pan | range -1.0000..1.0000 step 0.0000 | default 0.5000
+22 s3Linked v1 | Stage 3 Linked | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+23 s3In v1 | Stage 3 In | range 0.0000..1.0000 step 0.0000 | default 0.0000
+24 s3Link v1 | Stage 3 Link | range 0.0000..1.2000 step 0.0000 | default 0.6200
+25 s3Delay v1 | Stage 3 Delay | range 0.0000..1.0000 step 0.0000 | default 0.6645
+26 s3Source v1 | Stage 3 Move source | range 0.0000..4.0000 step 1.0000 | default 4.0000 | choices Off;LFO 1;LFO 2;Follower;Stage before
+27 s3Move v1 | Stage 3 Move | range -1.0000..1.0000 step 0.0000 | default 0.2000
+28 s3Sync v1 | Stage 3 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+29 s3Feedback v1 | Stage 3 Feedback | range 0.0000..1.2000 step 0.0000 | default 0.2500
+30 s3Back v1 | Stage 3 Back | range 0.0000..1.2000 step 0.0000 | default 0.2000
+31 s3Level v1 | Stage 3 Level | range 0.0000..1.0000 step 0.0000 | default 0.6797
+32 s3Pan v1 | Stage 3 Pan | range -1.0000..1.0000 step 0.0000 | default 0.0000
+33 feed v1 | Feed | range 0.0000..1.0000 step 1.0000 | default 0.0000 | choices Sum;Split
+34 keepGoing v1 | Keep going | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+35 breakdown v1 | Breakdown | range 0.0000..1.0000 step 0.0000 | default 0.1200
+36 lag v1 | Lag | range 0.0000..1.0000 step 0.0000 | default 0.4959
+37 lfo1Rate v1 | LFO 1 Rate | range 0.0000..1.0000 step 0.0000 | default 0.4475
+38 lfo1Shape v1 | LFO 1 Shape | range 0.0000..6.0000 step 1.0000 | default 0.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+39 lfo1Sync v1 | LFO 1 Sync | range 0.0000..1.0000 step 1.0000 | default 0.0000 | switch
+40 lfo1Spread v1 | LFO 1 Spread | range 0.0000..1.0000 step 0.0000 | default 1.0000
+41 lfo2Rate v1 | LFO 2 Rate | range 0.0000..1.0000 step 0.0000 | default 0.2813
+42 lfo2Shape v1 | LFO 2 Shape | range 0.0000..6.0000 step 1.0000 | default 6.0000 | choices Sine;Triangle;Saw up;Saw down;Square;Random steps;Random smooth
+43 lfo2Sync v1 | LFO 2 Sync | range 0.0000..1.0000 step 1.0000 | default 1.0000 | switch
+44 lfo2Spread v1 | LFO 2 Spread | range 0.0000..1.0000 step 0.0000 | default 0.5000
+45 followGain v1 | Follower Gain | range 0.0000..1.0000 step 0.0000 | default 0.5000
+46 followSpeed v1 | Follower Speed | range 0.0000..1.0000 step 0.0000 | default 0.4824
+47 mix v1 | Mix | range 0.0000..1.0000 step 0.0000 | default 0.4200
+48 out v1 | Out | range 0.0000..1.0000 step 0.0000 | default 0.7200

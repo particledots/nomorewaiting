@@ -147,8 +147,10 @@ GitHub Actions builds everything; nothing is compiled on a Mac by hand. Every pu
    value and menu entry, no overlaps, dimming, the flow lines in all eight ways of cutting loose, the path lights, the stored
    artwork, the live areas, the drawing cost), the presets, heavy automation, and every read-out (no number with more than
    2 decimals or 4 digits). It also draws the `panel-pictures` download.
-3. **macOS build**: AU and VST3, universal, ad-hoc signed; Apple's **auval** (Apple Silicon and Intel) and **pluginval**
-   (strictness 5, AU and VST3). Any failure makes the build red. Then the package with the shared installer and INSTALL.txt.
+3. **macOS build** on an Intel Mac: AU and VST3, universal, ad-hoc signed, packed with the shared installer and INSTALL.txt;
+   the engine test, Apple's **auval** and **pluginval** (strictness 5, AU and VST3) as Intel code.
+4. **Apple Silicon check**: the same package unpacked on an Apple Silicon Mac; the engine test, auval and pluginval again. Any
+   failure makes the run red. The package goes into the private draft release only when everything has passed.
 
 Layout: `engine/` (the sound: plain C++17, no JUCE, reusable), `plugin/` (the AU / VST3 wrapper, controls, panel), `check/`,
 `tools/install/` (the shared installer, unchanged).

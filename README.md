@@ -8,7 +8,7 @@ build guide and schematic were used only to understand how it behaves.
 In Logic: **Audio Units > particledots > No More Waiting** (an audio effect: put it in an Audio FX slot, mono, mono to
 stereo, or stereo).
 
-Status: **0.1.0 (milestone 1 of 1) built; not yet tested in Logic.**
+Status: **finished. 0.1.0 (milestone 1 of 1) tested in Logic: works, sounds great** (reported 2026-12-29).
 
 ## Installing
 
@@ -169,4 +169,4 @@ Fonts: Space Grotesk and Marcellus (SIL Open Font License, licences in `plugin/F
 
 ## Test results
 
-**Milestone 1 (0.1.0)**: not yet tested in Logic.
+**Milestone 1 (0.1.0)**: tested in Logic by Bryn, reported 2026-12-29 (Mac not named): "tested and sounds great".
